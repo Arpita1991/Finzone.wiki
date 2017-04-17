@@ -1,1 +1,1 @@
-[[(https://github.com/Arpita1991/Finzone/blob/master/image/MainActivity.PNG)]]
+[[https://github.com/Arpita1991/Finzone/blob/master/image/MainActivity.PNG]]
