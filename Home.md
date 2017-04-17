@@ -1,1 +1,1 @@
-[[https://github.com/Arpita1991/Finzone/tree/master/image/chat.PNG]]
+[[https://github.com/Arpita1991/Finzone/blob/master/image/chat.PNG]]
