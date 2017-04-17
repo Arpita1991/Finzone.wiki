@@ -1,3 +1,4 @@
+https://github.com/Arpita1991/Finzone/wiki/Home/_edit#Finzone - Stock Market Simulator
 [[https://github.com/Arpita1991/Finzone/blob/master/image/chat.PNG]]
 [[https://github.com/Arpita1991/Finzone/blob/master/image/asset.PNG]]
 [[https://github.com/Arpita1991/Finzone/blob/master/image/bank.PNG]]
